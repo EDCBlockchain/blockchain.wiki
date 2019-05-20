@@ -63,7 +63,7 @@ Then make any of 'history_api'-requests:
 
 `> {"method":"call","params":[3,"get_account_operation_history3",["1.2.20","1.11.12",100,"1.11.15",[58,59]]],"id":1}`
 
-From old to new elements. Available only 'transfer' operation for now (has index '0'):
+Get entities from old to new elements. Available only 'transfer' operation for now (has index '0'):
 
 `> {"method":"call","params":[2,"get_account_operation_history4",["1.2.837958","1.11.27453105",100,[0]]],"id":1}`
 
