@@ -10,7 +10,7 @@ Then you have to make 'login' procedure without parameters:
 
 Remember returned 'id:1', it can be different.
 
-Witness_node uses two levels of api: '**history**' and '**database**'. Each of them has its own set of api's.
+It is convenient for you to use only two levels of api: '**history**' and '**database**'. Each of them has its own set of api's.
 
 So, if we need to use api 'get_full_accounts' (for example) then:
 
