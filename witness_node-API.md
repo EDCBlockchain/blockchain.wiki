@@ -59,8 +59,6 @@ Then make any of 'history_api'-requests:
 
 **Examples of additional the most useful commands of 'history' level:**
 
-`> {"method":"call","params":[3,"get_account_history",["1.2.837958","1.11.0",100,"1.11.0"]],"id":1}`
-
 `> {"method":"call","params":[3,"get_account_operation_history",["1.2.837958",0,100]],"id":1}`
 
 `> {"method":"call","params":[3,"get_account_operation_history3",["1.2.20","1.11.12",100,"1.11.15",[58,59]]],"id":1}`
