@@ -89,7 +89,7 @@ Examples of the most useful commands:
 
 > unlocked >>> list_account_balances test1
 
-From new entities to new:
+From new entities to old:
 
 > unlocked >>> get_account_history_part "1.2.837958" "1.11.24378019" 5 "1.11.24417095"
 
