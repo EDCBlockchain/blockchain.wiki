@@ -72,7 +72,7 @@ Sample of ws-rpc-request to cli_wallet:
 
 Sample of POST-request:
 
-> curl -XPOST -H "Content-type: application/json" -d '{ "jsonrpc": "2.0", "method": "suggest_brain_key", "params": [], "id": 1 }' 'http://127.0.0.1:5901/rpc'
+> curl -XPOST -H "Content-type: application/json" -d '{ "jsonrpc": "2.0", "method": "suggest_brain_key", "params": [], "id": 1 }' 'http://127.0.0.1:8086/rpc'
 
 Response:
 
