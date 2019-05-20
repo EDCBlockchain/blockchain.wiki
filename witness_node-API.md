@@ -69,7 +69,5 @@ From old to new elements. Available only 'transfer' operation for now (has index
 
 Full list of witness_node 'history' api-commands is available [here](https://github.com/EDCBlockchain/blockchain/blob/master/libraries/app/include/graphene/app/api.hpp#L362)
 
-***
-
 Full list of operations is available [here](https://github.com/EDCBlockchain/blockchain/blob/master/libraries/chain/include/graphene/chain/protocol/operations.hpp#L52)
 
