@@ -21,5 +21,5 @@ Common characteristics:
 
 [Market exchange and merchant integration](https://github.com/EDCBlockchain/blockchain/wiki/Market-exchange-and-merchant-integration)
 
-Also, you can find instructions for building & run [here](https://github.com/EDCBlockchain/blockchain/wiki/Build-&-run)
+Also, you can find instructions for build & run [here](https://github.com/EDCBlockchain/blockchain/wiki/Build-&-run)
 
