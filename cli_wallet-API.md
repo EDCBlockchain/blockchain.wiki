@@ -99,7 +99,7 @@ From old to new:
 
 > unlocked >>> get_account_operation_history4 "1.2.837958" "1.11.27453105" 100 [0]
 
-A full list of cli_wallet commands is available [here](https://github.com/EDCBlockchain/blockchain/blob/master/libraries/wallet/include/graphene/wallet/wallet.hpp#L1645):
+A full list of cli_wallet commands is available [here](https://github.com/EDCBlockchain/blockchain/blob/master/libraries/wallet/include/graphene/wallet/wallet.hpp#L1645)
 
 
 
