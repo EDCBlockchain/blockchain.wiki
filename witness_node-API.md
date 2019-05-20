@@ -8,7 +8,7 @@ After that you have to make 'login' procedure without parameters:
 
 `< {"id":1,"result":true}`
 
-Remember returned 'id:1', it can be different.
+Remember returned 'id:1', it may be different.
 
 It is convenient for you to use only two levels of api: '**history**' and '**database**'. Each of them has its own set of api's.
 
