@@ -19,5 +19,5 @@ Common characteristics:
 * Among them the number of delayed nodes with the full transaction history: 5
 * Amount of started cli_wallet's (for serving of receive-service and syncing with back-end): 11
 
-You can find instructions for building [here](https://github.com/EDCBlockchain/blockchain/wiki/Build-&-run)
+You can find instructions for building & run [here](https://github.com/EDCBlockchain/blockchain/wiki/Build-&-run)
 
