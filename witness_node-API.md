@@ -33,9 +33,9 @@ Note about ""id":11" in request. It is your own ID, generated for you purposes a
 
 `> {"method":"call","params":[2,"get_full_accounts",[["test30"],true]],"id":11}`
 
-`> {"method":"call","params":[0,"get_account_by_name",["test30"]],"id":1}`
+`> {"method":"call","params":[2,"get_account_by_name",["test30"]],"id":1}`
 
-`> {"method":"call","params":[0,"get_account_balances",["1.2.18",["1.3.1"]]],"id":1}`
+`> {"method":"call","params":[2,"get_account_balances",["1.2.18",["1.3.1"]]],"id":1}`
 
 , where "1.2.18" - ID of account.
 
