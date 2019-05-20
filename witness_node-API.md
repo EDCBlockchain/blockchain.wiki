@@ -1,6 +1,8 @@
-After starting your witness_node you can connect to it by ws (WebSockets protocol). For example, if your node started with "--rpc-endpoint=127.0.0.1:5909" then (for our samples we are using 'wscat' utility):
+After starting your witness_node you can connect to it by ws (WebSockets protocol). For example, if your node started with "--rpc-endpoint=127.0.0.1:5909" then:
 
 `wscat -c ws://127.0.0.1:5909`
+
+(for our samples we are using 'wscat' utility)
 
 After that you have to make 'login' procedure without parameters:
 
