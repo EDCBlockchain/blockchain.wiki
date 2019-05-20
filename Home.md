@@ -19,5 +19,5 @@ Common characteristics:
 * Among them the number of delayed nodes with the full transaction history: 5
 * Amount of started cli_wallet's (for serving of receive-service and syncing with back-end): 11
 
-You can integrate your trading exchange or merchant by the instructions below:
+You can find instructions for building and integrating of EDC Blockchain with your trading exchange (or merchant) below:
 
