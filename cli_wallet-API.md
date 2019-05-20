@@ -79,7 +79,25 @@ Response:
        "result":{"brain_priv_key":"DIVERT DISWOOD SCALDIC BETHUMP BEGULF POPPLY BUGDOM VANITY MANDATE DUPLEX UNHULL RISSLE SINGLET WEEDFUL GALANAS QUOTEE","wif_priv_key":"5JsdQQiS5NzQA5Dez5y1iCsHN8fLaRLeMYePoLr7k1WmHyB2n9v","pub_key":"EDC7FYq2djQA4m8QEs6PRoNg9sm5Nyjj3QjKYcE74EFe6wUDgXoMG"}
     }
 
-A full list of cli_wallet's commands is available here:
+***
+
+Examples of the most useful commands:
+
+> unlocked >>> transfer test1 test2 1000.000 EDC "here is the cash" true
+
+> unlocked >>> list_account_balances test1
+
+From new entities to new:
+
+> unlocked >>> get_account_history_part "1.2.837958" "1.11.24378019" 5 "1.11.24417095"
+
+, where 1.2.837958 - account's ID, 5 - limit, 1.11.24378019 - ID of history object.
+
+From old to new:
+
+> unlocked >>> get_account_operation_history4 "1.2.837958" "1.11.27453105" 100 [0]
+
+A full list of cli_wallet commands is available here:
 
 https://github.com/EDCBlockchain/blockchain/blob/master/libraries/wallet/include/graphene/wallet/wallet.hpp#L1645
 
