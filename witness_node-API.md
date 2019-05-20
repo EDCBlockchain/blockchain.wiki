@@ -2,7 +2,7 @@ After starting your witness_node you can connect to it by ws (WebSockets protoco
 
 `wscat -c ws://127.0.0.1:5909`
 
-Then you have to make 'login' procedure without parameters:
+After that you have to make 'login' procedure without parameters:
 
 `> {"method":"call","params":[1,"login",["",""]],"id":1}`
 
