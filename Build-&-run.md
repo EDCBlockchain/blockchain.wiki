@@ -53,21 +53,9 @@ Running:
 user@user:~/blockchain$ ./programs/witness_node/witness_node --data-dir=data --rpc-endpoint=127.0.0.1:5909 --genesis-json=genesis.json
 ```
 
-A list of witness_node commands is available here:
-
-   https://github.com/EDCBlockchain/blockchain/blob/master/libraries/app/include/graphene/app/database_api.hpp#L659
-   
-   and here:
-   
-   https://github.com/EDCBlockchain/blockchain/blob/master/libraries/app/include/graphene/app/api.hpp#L362
-
 ### cli_wallet
 
 Then, in a separate terminal window, start the command-line wallet `cli_wallet`:
 ```bash
 user@user:~/blockchain$ ./programs/cli_wallet/cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --rpc-http-endpoint=127.0.0.1:8086 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=wallet.json --no-backups
 ```
-
-A list of CLI wallet commands is available here:
-
-   https://github.com/EDCBlockchain/blockchain/blob/master/libraries/wallet/include/graphene/wallet/wallet.hpp#L1645
