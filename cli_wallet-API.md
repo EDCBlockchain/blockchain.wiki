@@ -6,6 +6,58 @@ For example, if your cli_wallet has started with command like this:
 
 then you can do your rpc-ws-requests on 8085 port and REST-requests on 8086.
 
+But firstly after cli_wallet's starting you must set its password:
+
+new >>> set_password 'any_password'
+
+locked >>> unlock 'password'
+
+**Don't lose your wallet.json!**
+
+***
+
+Sample of terminal's command:
+
+unlocked >>> info
+
+Response:
+
+    { 
+     "head_block_num": 17281118,
+     "head_block_id": "0107b05e1d0bfbb035858a1eef6976e39ed2b269",
+     "head_block_age": "4 seconds old",
+     "next_maintenance_time": "18 hours in the future",
+     "chain_id": "979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126",
+     "participation": "100.00000000000000000",
+     "active_witnesses": [
+       "1.6.1",
+       "1.6.2",
+       "1.6.3",
+       "1.6.4",
+       "1.6.5",
+       "1.6.6",
+       "1.6.7",
+       "1.6.8",
+       "1.6.9",
+       "1.6.10",
+       "1.6.11"
+     ],
+     "active_committee_members": [
+       "1.5.0",
+       "1.5.11",
+       "1.5.1",
+       "1.5.2",
+       "1.5.3",
+       "1.5.4",
+       "1.5.5",
+       "1.5.6",
+       "1.5.7",
+       "1.5.8",
+       "1.5.9",
+       "1.5.10"
+     ]
+    }
+
 ***
 
 Sample of ws-rpc-request to cli_wallet:
@@ -27,6 +79,8 @@ Response:
        "result":{"brain_priv_key":"DIVERT DISWOOD SCALDIC BETHUMP BEGULF POPPLY BUGDOM VANITY MANDATE DUPLEX UNHULL RISSLE SINGLET WEEDFUL GALANAS QUOTEE","wif_priv_key":"5JsdQQiS5NzQA5Dez5y1iCsHN8fLaRLeMYePoLr7k1WmHyB2n9v","pub_key":"EDC7FYq2djQA4m8QEs6PRoNg9sm5Nyjj3QjKYcE74EFe6wUDgXoMG"}
     }
 
+A full list of cli_wallet's commands is available here:
 
+https://github.com/EDCBlockchain/blockchain/blob/master/libraries/wallet/include/graphene/wallet/wallet.hpp#L1645
 
 
