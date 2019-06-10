@@ -20,7 +20,7 @@ So, if we need to use api 'get_full_accounts' (for example) then:
 
 `< {"id":2,"result":2}`
 
-Send it only once for all next api's of 'database' level and remember returned '"result":2' value.
+Send this only once for all next api's of 'database' level and remember returned '"result":2' value.
 Our next request should be:
 
 `> {"method":"call","params":[2,"get_full_accounts",[["test30"],true]],"id":11}`
