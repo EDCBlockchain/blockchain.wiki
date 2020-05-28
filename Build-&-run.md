@@ -26,7 +26,7 @@ If your dependencies are already built then (with replacing the paths with yours
 ```bash
 user@user:~$ git clone git@github.com:EDCBlockchain/blockchain.git
 user@user:~$ cd blockchain
-user@user:~$ cmake .. -DBOOST_ROOT="/home/devuser/Work/boost_1_63_0_gcc-7.5" -DCMAKE_BUILD_TYPE=RelWithDebInfo
+user@user:~$ cmake . -DBOOST_ROOT="/home/devuser/Work/boost_1_63_0_gcc-7.5" -DCMAKE_BUILD_TYPE=RelWithDebInfo
 user@user:~$ make -j6
 ```
 
