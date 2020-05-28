@@ -21,16 +21,6 @@ user@user:~$ cd <boost-root-directory-after-unpacking>
 user@user:~$ ./bootstrap.sh
 user@user:~$ ./b2 toolset=gcc-7 variant=release -j6 && sudo ldconfig
 ```
-- openssl 1.1.0j:
-
-```bash
-user@user:~$ wget 'https://www.openssl.org/source/openssl-1.1.0j.tar.gz'
-user@user:~$ cd <openssl-directory-after-unpacking>
-user@user:~$ ./config
-user@user:~$ make CC=gcc-7
-user@user:~$ sudo ldconfig
-```
-
 If your dependencies are already built then (with replacing the paths with yours, of course):
 
 ```bash
