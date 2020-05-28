@@ -36,7 +36,7 @@ If your dependencies are already built then (with replacing the paths with yours
 ```bash
 user@user:~$ git clone git@github.com:EDCBlockchain/blockchain.git
 user@user:~$ cd blockchain
-user@user:~$ cmake -DCMAKE_C_COMPILER="/usr/bin/gcc-7" -DCMAKE_CXX_COMPILER="/usr/bin/g++-7" -DBOOST_ROOT="/home/devuser/work/boost_1_63_0" -DOPENSSL_ROOT_DIR="/home/devuser/work/openssl-1.1.0j" -DOPENSSL_INCLUDE_DIR="/home/devuser/work/openssl-1.1.0j/include" -DOPENSSL_LIBRARIES="/home/devuser/work/openssl-1.1.0j" -DCMAKE_BUILD_TYPE=RelWithDebInfo
+user@user:~$ cmake .. -DBOOST_ROOT="/home/devuser/Work/boost_1_63_0_gcc-7.5" -DCMAKE_BUILD_TYPE=RelWithDebInfo
 user@user:~$ make -j6
 ```
 
