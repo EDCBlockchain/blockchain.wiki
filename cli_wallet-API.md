@@ -6,7 +6,7 @@ For example, if your cli_wallet has started with command like this:
 
 `user@user:~/blockchain$ ./programs/cli_wallet/cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=./wallet.json --no-backups`
 
-then you can do your rpc-ws-requests on 8085 port and REST-requests on 8086.
+then you can do your http and rpc-ws requests on 8085 port.
 
 But firstly after cli_wallet's starting you must set its password:
 
