@@ -1,4 +1,16 @@
+### Download witness_node and additional programs
+```bash
+user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_last_version.tar programs_last_version.tar
+pass: y396neVEYBGzpdKR
+user$ tar -xvf programs_last_version.tar
+```
+
+
+
+
+
 ### Build & run
+If you need build project yourself then use information below.
 
 System requirements:
 - ubuntu 18.04 LTS 64bit;
