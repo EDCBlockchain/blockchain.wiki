@@ -1,8 +1,14 @@
-### Download witness_node and additional programs
+### Download the last vertion of witness_node and additional programs
 ```bash
 user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_last_version.tar programs_last_version.tar
 pass: y396neVEYBGzpdKR
 user$ tar -xvf programs_last_version.tar
+```
+### Download actual database for witness_node
+
+```bash
+scp download-user@downloads.blockchain.mn:/home/download-user/data.tar data.tar
+pass: y396neVEYBGzpdKR
 ```
 
 ### Build & run
@@ -51,7 +57,7 @@ Also, you must set list of seed-nodes :
 ```bash
 --seed-node
 ```
-For getting of actual seed-nodes ask blockchain team about it.
+For getting of actual seed-nodes ask blockchain team about it for your region.
 
 Example of witness_node starting:
 
