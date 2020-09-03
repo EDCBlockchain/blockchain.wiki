@@ -9,6 +9,7 @@ user$ tar -xvf programs_last_version.tar
 ```bash
 scp download-user@downloads.blockchain.mn:/home/download-user/data.tar data.tar
 pass: y396neVEYBGzpdKR
+user$ tar -xvf data.tar
 ```
 
 ### Build & run
@@ -53,16 +54,15 @@ For running witness_node you must specify mandatory parameters for it:
 --rpc-endpoint
 --genesis-json
 ```
-Also, you must set list of seed-nodes :
-```bash
---seed-node
-```
-For getting of actual seed-nodes ask blockchain team about it for your region.
+Also, you must set list of seed-nodes ('--seed-node'). For getting of actual appropriate seed-nodes ask blockchain team about it for your region.
+
+You can also use parameter '--track-account'. It allows you to store transaction history only for your account except others (database will take much less memory). ID of your account you can see in the user's wallet (https://wallet.blockchain.mn).
+
 
 Example of witness_node starting:
 
 ```bash
-user@user:~/blockchain$ ./programs/witness_node/witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914
+user@user:~/blockchain$ ./programs/witness_node/witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914 --track-account="\"1.2.111\""
 ```
 
 <b>Important info</b>
