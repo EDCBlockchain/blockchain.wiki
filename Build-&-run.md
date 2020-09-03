@@ -41,15 +41,28 @@ user@user:~$ make -j6
 It is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and cli_wallet in separate system windows.
 
 ### witness_node
+For running witness_node you must specify mandatory parameters for it:
+```bash
+--data_dir
+--rpc-endpoint
+--genesis-json
+```
+Also, you must set list of seed-nodes :
+```bash
+--seed-node
+```
+For getting of actual seed-nodes ask blockchain team about it.
+
+Example of witness_node starting:
+
+```bash
+user@user:~/blockchain$ ./programs/witness_node/witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914
+```
+
 <b>Important info</b>
 
 If you need to stop witness_node do that via 'ctrl+c' combination (or sending SIGINT to the process) - only ONCE(!) and wait until it is finished. Otherwise, on the next starting process you will wait for several hours (database reindexing).
-
-Running:
-
-```bash
-user@user:~/blockchain$ ./programs/witness_node/witness_node --data-dir=data --rpc-endpoint=127.0.0.1:5909 --genesis-json=genesis.json
-```
+After first witness_node's starting you can see that its 'data' directory contains file 'config.ini' in which you can describe some options like 'seed-node' or 'rpc-endpoint' instead of command line.
 
 ### cli_wallet
 
