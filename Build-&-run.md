@@ -1,4 +1,4 @@
-### Download the last vertion of witness_node and additional programs
+### Download the last version of witness_node and additional programs
 ```bash
 user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_last_version.tar programs_last_version.tar
 pass: y396neVEYBGzpdKR
