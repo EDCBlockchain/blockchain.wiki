@@ -1,3 +1,9 @@
+### System requirements:
+- ubuntu 18.04 LTS 64bit;
+- 20-100 GB SSD;
+- 30 GB of RAM for full transaction history or 10 GB for partial;
+- swap 20GB;
+
 ### Download the latest version of witness_node and additional programs
 ```bash
 user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_last_version.tar programs_last_version.tar
@@ -60,11 +66,6 @@ user@user:~/blockchain$ ./cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 -
 
 ### Build & run
 If you need to build the project yourself then use information below.
-
-System requirements:
-- ubuntu 18.04 LTS 64bit;
-- 50-100 GB SSD;
-- 30 GB of RAM for full transaction history or 15 GB for partial;
 
 First of all you need to install gcc-7/g++-7 compilers and dependencies:
 
