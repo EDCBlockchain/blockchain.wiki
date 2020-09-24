@@ -18,6 +18,45 @@ pass: y396neVEYBGzpdKR
 user$ tar -xvf data.tar
 ```
 
+### witness_node
+Create directory named 'blockchain' or something like that:
+
+```bash
+user@user:~$ mkdir blockchain && cd blockchain
+
+```
+Copy binary 'witness_node', 'genesis.json' and 'data' directory into 'blockchain'.
+
+For running witness_node you must specify mandatory parameters for it:
+```bash
+--data_dir
+--rpc-endpoint
+--genesis-json
+```
+Also, you must set list of seed-nodes ('--seed-node'). For getting of actual appropriate seed-nodes ask blockchain team about it for your region.
+
+You can also use parameter '--track-account'. It allows you to store transaction history only for your account except others (database will take much less memory). ID of your account you can see in the user's wallet (https://wallet.blockchain.mn).
+
+
+Example of witness_node starting:
+
+```bash
+user@user:~/blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914 --track-account="\"1.2.111\""
+```
+
+<b>Important info</b>
+
+If you need to stop witness_node do that via 'ctrl+c' combination (or sending SIGINT to the process) - only ONCE(!) and wait until it is finished. Otherwise, on the next starting process you will wait for several hours (database reindexing).
+After first witness_node's starting you can see that its 'data' directory contains file 'config.ini' in which you can describe some options like 'seed-node' or 'rpc-endpoint' instead of command line.
+Also, it is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and/or cli_wallet in separate system windows.
+
+### cli_wallet
+
+Then, in a separate terminal window, start the command-line wallet `cli_wallet`:
+```bash
+user@user:~/blockchain$ ./programs/cli_wallet/cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=./wallet.json --no-backups
+```
+
 ### Build & run
 If you need to build the project yourself then use information below.
 
@@ -49,44 +88,4 @@ user@user:~$ git clone git@github.com:EDCBlockchain/blockchain.git
 user@user:~$ cd blockchain
 user@user:~$ cmake . -DBOOST_ROOT="/home/devuser/Work/boost_1_63_0_gcc-7.5" -DCMAKE_BUILD_TYPE=RelWithDebInfo
 user@user:~$ make -j6
-```
-
-It is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and cli_wallet in separate system windows.
-
-### witness_node
-Create directory named 'blockchain' or something like that:
-
-```bash
-user@user:~$ mkdir blockchain && cd blockchain
-
-```
-Copy binary 'witness_node', 'genesis.json' and 'data' directory into 'blockchain'.
-
-For running witness_node you must specify mandatory parameters for it:
-```bash
---data_dir
---rpc-endpoint
---genesis-json
-```
-Also, you must set list of seed-nodes ('--seed-node'). For getting of actual appropriate seed-nodes ask blockchain team about it for your region.
-
-You can also use parameter '--track-account'. It allows you to store transaction history only for your account except others (database will take much less memory). ID of your account you can see in the user's wallet (https://wallet.blockchain.mn).
-
-
-Example of witness_node starting:
-
-```bash
-user@user:~/blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914 --track-account="\"1.2.111\""
-```
-
-<b>Important info</b>
-
-If you need to stop witness_node do that via 'ctrl+c' combination (or sending SIGINT to the process) - only ONCE(!) and wait until it is finished. Otherwise, on the next starting process you will wait for several hours (database reindexing).
-After first witness_node's starting you can see that its 'data' directory contains file 'config.ini' in which you can describe some options like 'seed-node' or 'rpc-endpoint' instead of command line.
-
-### cli_wallet
-
-Then, in a separate terminal window, start the command-line wallet `cli_wallet`:
-```bash
-user@user:~/blockchain$ ./programs/cli_wallet/cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=./wallet.json --no-backups
 ```
