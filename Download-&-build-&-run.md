@@ -13,7 +13,7 @@ user$ tar -xvf data.tar
 ```
 
 ### Build & run
-If you need build the project yourself then use information below.
+If you need to build the project yourself then use information below.
 
 System requirements:
 - ubuntu 18.04 LTS 64bit;
