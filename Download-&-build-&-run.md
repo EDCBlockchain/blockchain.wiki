@@ -48,7 +48,8 @@ user@user:~/blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.
 
 If you need to stop witness_node do that via 'ctrl+c' combination (or sending SIGINT to the process) - only ONCE(!) and wait until it is finished. Otherwise, on the next starting process you will wait for several hours (database reindexing).
 After first witness_node's starting you can see that its 'data' directory contains file 'config.ini' in which you can describe some options like 'seed-node' or 'rpc-endpoint' instead of command line.
-Also, it is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and/or cli_wallet in separate system windows.
+
+Also, it is very comfortable to use 'screen' or 'tmux' utility for starting witness_node and/or cli_wallet in separate system windows.
 
 ### cli_wallet
 
