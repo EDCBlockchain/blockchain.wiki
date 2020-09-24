@@ -48,6 +48,7 @@ user@user:~$ make -j6
 It is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and cli_wallet in separate system windows.
 
 ### witness_node
+Create directory named 'blockchain' or something like that:
 
 ```bash
 user@user:~$ mkdir blockchain && cd blockchain
