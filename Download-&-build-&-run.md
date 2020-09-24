@@ -48,6 +48,13 @@ user@user:~$ make -j6
 It is very comfortably to use 'screen' or 'tmux' utility for starting witness_node and cli_wallet in separate system windows.
 
 ### witness_node
+
+```bash
+user@user:~$ mkdir blockchain && cd blockchain
+
+```
+Copy binary 'witness_node', 'genesis.json' and 'data' directory into 'blockchain'.
+
 For running witness_node you must specify mandatory parameters for it:
 ```bash
 --data_dir
