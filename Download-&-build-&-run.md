@@ -4,6 +4,12 @@ user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_las
 pass: y396neVEYBGzpdKR
 user$ tar -xvf programs_last_version.tar
 ```
+After unpacking, in the inner directory you should see the next files:
+- witness_node;
+- delayed_node;
+- cli_wallet;
+- genesis.json;
+
 ### Download actual database for witness_node
 
 ```bash
