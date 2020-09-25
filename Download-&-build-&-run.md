@@ -25,13 +25,13 @@ user$ tar -xvf data.tar
 ```
 
 ### witness_node
-Create directory named 'blockchain' or something like that:
+Create directory named 'edc-blockchain' or something like that:
 
 ```bash
-user@user:~$ mkdir blockchain && cd blockchain
+user@user:~$ mkdir edc-blockchain && cd edc-blockchain
 
 ```
-Copy binary 'witness_node', 'genesis.json' and 'data' directory into 'blockchain'.
+Copy binary 'witness_node', 'genesis.json' and 'data' directory into 'edc-blockchain'.
 
 For running witness_node you must specify mandatory parameters for it:
 ```bash
@@ -39,7 +39,7 @@ For running witness_node you must specify mandatory parameters for it:
 --rpc-endpoint
 --genesis-json
 ```
-Also, you must set list of seed-nodes ('--seed-node'). For getting of actual appropriate seed-nodes ask blockchain team about it for your region.
+Also, you must set list of seed-nodes ('--seed-node'). For getting of actual appropriate seed-nodes ask EDC-blockchain team about it for your region.
 
 You can also use parameter '--track-account'. It allows you to store transaction history only for your account except others (database will take much less memory). ID of your account you can see in the user's wallet (https://wallet.blockchain.mn).
 
@@ -47,7 +47,7 @@ You can also use parameter '--track-account'. It allows you to store transaction
 Example of witness_node starting:
 
 ```bash
-user@user:~/blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914 --track-account="\"1.2.111\""
+user@user:~/edc-blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=eu-slave1.blockchain.mn:5908 --seed-node=eu-slave2.blockchain.mn:5914 --track-account="\"1.2.111\""
 ```
 
 <b>Important info</b>
@@ -104,7 +104,7 @@ https://www.computerhope.com/unix/screen.htm
 
 Then, in a separate terminal window, start the command-line wallet `cli_wallet`:
 ```bash
-user@user:~/blockchain$ ./cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=./wallet.json --no-backups
+user@user:~/edc-blockchain$ ./cli_wallet --server-rpc-endpoint=ws://127.0.0.1:5909 --rpc-endpoint=127.0.0.1:8085 --chain-id=979b29912e5546dbf47604692aafc94519f486c56221a5705f0c7f5f294df126 --wallet-file=./wallet.json --no-backups
 ```
 
 ### Build & run
