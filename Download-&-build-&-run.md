@@ -57,6 +57,49 @@ After first witness_node's starting you can see that its 'data' directory contai
 
 Also, it is very comfortable to use 'screen' or 'tmux' utility for starting witness_node and/or cli_wallet in separate system windows.
 
+Install 'screen' utility:
+```bash
+user@user:~$ apt-get update
+user@user:~$ apt install screen
+```
+Create new screen with name 'myscreen' and attach (enter into) it:
+```bash
+user@user:~$ screen -S myscreen
+```
+Exit from the screen (if you are in it now):
+```bash
+user@user:~$ Ctrl+a, d
+```
+List of existing screen:
+```bash
+user@user:~$ screen -ls
+```
+(you can see ID of each screen there too)
+
+Attach screen (enter into screen 'myscreen'):
+```bash
+user@user:~$ screen -r myscreen
+```
+or (by its ID):
+```bash
+user@user:~$ screen -r 123456
+```
+Detach screen:
+```bash
+user@user:~$ screen -d myscreen
+```
+or (by its ID):
+```bash
+user@user:~$ screen -d 123456
+```
+Delete screen (if you are in it now):
+```bash
+user@user:~$ ctrl+a, k
+```
+
+More commands:
+https://www.computerhope.com/unix/screen.htm
+
 ### cli_wallet
 
 Then, in a separate terminal window, start the command-line wallet `cli_wallet`:
