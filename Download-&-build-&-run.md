@@ -47,7 +47,7 @@ You can also use parameter '--track-account'. It allows you to store transaction
 Example of witness_node starting:
 
 ```bash
-user@user:~/edc-blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=<seed-node1>:111 --seed-node=<seed-node2>:111 --track-account="\"1.2.111\""
+user@user:~/edc-blockchain$ ./witness_node --data-dir=./data --rpc-endpoint=127.0.0.1:5909 --genesis-json=./genesis.json --seed-node=seed-node1:111 --seed-node=seed-node2:111 --track-account="\"1.2.111\""
 ```
 
 <b>Important info</b>
