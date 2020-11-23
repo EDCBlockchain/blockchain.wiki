@@ -5,11 +5,19 @@
 - swap 20GB;
 
 ### Download the latest version of witness_node and additional programs
+- ubuntu 18.04:
 ```bash
-user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_last_version.tar programs_last_version.tar
+user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_ubuntu_18.04.tar programs_ubuntu_18.04.tar
 pass: y396neVEYBGzpdKR
-user$ tar -xvf programs_last_version.tar
+user$ tar -xvf programs_ubuntu_18.04.tar
 ```
+- ubuntu 16.04:
+```bash
+user$ scp download-user@downloads.blockchain.mn:/home/download-user/programs_ubuntu_16.04.tar programs_ubuntu_16.04.tar
+pass: y396neVEYBGzpdKR
+user$ tar -xvf programs_ubuntu_16.04.tar
+```
+
 After unpacking, in the inner directory you should see the next files:
 - witness_node;
 - delayed_node;
