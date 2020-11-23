@@ -122,15 +122,25 @@ Then build these libraries (using compilers above):
 
 ```bash
 user@user:~$ wget 'https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.tar.gz'
-user@user:~$ cd <boost-root-directory-after-unpacking>
+user@user:~$ tar -xvf boost_1_63_0.tar.gz
+user@user:~$ cd boost_1_63_0
 user@user:~$ ./bootstrap.sh
 user@user:~$ ./b2 toolset=gcc-7 variant=release -j6 && sudo ldconfig
 ```
+- openssl 1.1.1h:
+
+```bash
+user@user:~$ wget 'https://www.openssl.org/source/openssl-1.1.1h.tar.gz'
+user@user:~$ tar -xvf openssl-1.1.1h.tar.gz
+user@user:~$ cd openssl-1.1.1h
+user@user:~$ ./config && make -j6
+```
+
 If your dependencies are already built then (with replacing the paths with yours, of course):
 
 ```bash
 user@user:~$ git clone git@github.com:EDCBlockchain/blockchain.git
 user@user:~$ cd blockchain
-user@user:~$ cmake . -DBOOST_ROOT="/home/devuser/Work/boost_1_63_0_gcc-7.5" -DCMAKE_BUILD_TYPE=RelWithDebInfo
+user@user:~$ cmake . -DBOOST_ROOT="/home/devuser/boost_1_63_0" -DOPENSSL_ROOT_DIR="/home/devuser/openssl-1.1.1h" -DCMAKE_BUILD_TYPE=RelWithDebInfo
 user@user:~$ make -j6
 ```
