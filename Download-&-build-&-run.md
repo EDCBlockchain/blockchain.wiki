@@ -125,7 +125,7 @@ user@user:~$ wget 'https://sourceforge.net/projects/boost/files/boost/1.63.0/boo
 user@user:~$ tar -xvf boost_1_63_0.tar.gz
 user@user:~$ cd boost_1_63_0
 user@user:~$ ./bootstrap.sh
-user@user:~$ ./b2 toolset=gcc-7 variant=release -j6 && sudo ldconfig
+user@user:~$ ./b2 variant=release -j8
 ```
 - openssl 1.1.1h:
 
