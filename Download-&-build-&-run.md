@@ -133,7 +133,8 @@ user@user:~$ ./b2 toolset=gcc-7 variant=release -j6 && sudo ldconfig
 user@user:~$ wget 'https://www.openssl.org/source/openssl-1.1.1h.tar.gz'
 user@user:~$ tar -xvf openssl-1.1.1h.tar.gz
 user@user:~$ cd openssl-1.1.1h
-user@user:~$ ./config && make -j6
+user@user:~$ ./config
+user@user:~$ make -j6
 ```
 
 If your dependencies are already built then (with replacing the paths with yours, of course):
