@@ -142,6 +142,7 @@ If your dependencies are already built then (with replacing the paths with yours
 ```bash
 user@user:~$ git clone git@github.com:EDCBlockchain/blockchain.git
 user@user:~$ cd blockchain
-user@user:~$ cmake . -DBOOST_ROOT="/home/user/boost_1_63_0" -DOPENSSL_ROOT_DIR="/home/user/openssl-1.1.1h" -DCMAKE_BUILD_TYPE=RelWithDebInfo
+user@user:~$ mkdir build && cd build
+user@user:~$ cmake .. -DBOOST_ROOT="/home/user/boost_1_63_0" -DOPENSSL_ROOT_DIR="/home/user/openssl-1.1.1h" -DCMAKE_BUILD_TYPE=RelWithDebInfo
 user@user:~$ make -j6
 ```
